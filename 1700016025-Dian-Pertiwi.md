@@ -2,7 +2,8 @@
 
 
 Pusat kesehatan masyarakat (Puskesmas) sebagai ujung tombak dan sekaligus sebagai tolak ukur pelayanan publik di bidang kesehatan, merupakan salah satu pilar dalam memenuhi tuntutan reformasi birokrasi.Selaku pelayanan kesehatan yang langsung bersentuhan dengan masyarakat, tentu harus mendapat pengakuan dari pemerintah dalam memberikan pelayanan.
-
+#
+#
 
 ![image](https://user-images.githubusercontent.com/61131073/88014118-16dbaa80-caa9-11ea-805a-8e48317c09ad.png)
 
