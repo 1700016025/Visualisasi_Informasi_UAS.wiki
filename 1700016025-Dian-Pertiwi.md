@@ -10,8 +10,9 @@ Pusat kesehatan masyarakat (Puskesmas) Kalimantan Timur sebagai ujung tombak dan
 
 Agar mudah dipahami maka akan dibuat chart (Diagram) dengan data yang telah diakses dari Badan Pusat Statistik Provinsi Kaltim.
 Berikut ini telah dibuat Column Chart untuk membandingkan nilai pada tiap kategorinya
-
+#
+#
 ![image](https://user-images.githubusercontent.com/61131073/88014118-16dbaa80-caa9-11ea-805a-8e48317c09ad.png)
-
-
+#
+#
 ![image](https://user-images.githubusercontent.com/61131073/88014173-3ecb0e00-caa9-11ea-8f3b-e72352964c17.png)
