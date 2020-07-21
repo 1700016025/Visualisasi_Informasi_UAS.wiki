@@ -16,9 +16,26 @@ Data yang akan divisualisasikan adalah data provinsi yang setiap data berbeda-be
 #
 # Menyiapkan Data JSON
  
-Data yang akan di Visualkan adalah sebuah data pada tiap Provinsi yang setiap datanya berbeda dan seorang Mahasiwa bertanggung jawab akan masing-masing data. Data yang saya akan Visualisasikan pada Aplikasi MapLinker ini adalah data jumlah Bandara Udara yang ada di Provinsi Kalimantan Timur. Berikut adalah data yang berhasil dikumpulkan :
-
 Data JSON yang telah dibuat kemudian dimasukkan kedalam file data JSON sesuai dengan tempatnya masing-masing dan data JSON ini akan diletakkan di kalimantan timur dan jangan lupa di simpan. gambarnya sebagai berikut.
+#
+#
+    {
+                "title": "Data Puskesmas Di Kalimantan Timur 2015",
+                "type": "ColumnChart",
+                "columns": ["Kabupaten/Kota", "Puskesmas", "Puskemas Pembantu", "Dokter Puskemas"],
+                "data": [
+                    ["Paser", 17, 102, 31],
+                    ["Kutai Barat", 18, 86, 41],
+                    ["Kutai Kartanegara", 32, 173, 96],
+                    ["Kutai Timur", 21, 95, 63],
+                    ["Berau", 19, 92, 38],
+                    ["Penajam Paser Utara", 11, 44, 33],
+                    ["Balik Papan", 27, 14, 154],
+                    ["Samarinda", 43, 102, 107],
+                    ["Bontang", 6, 2, 35],
+                    ["Mahakam Ulu", 5, 18, 9]
+                ]
+            },
 #
 #
 ![image](https://user-images.githubusercontent.com/61131073/88014118-16dbaa80-caa9-11ea-805a-8e48317c09ad.png)
