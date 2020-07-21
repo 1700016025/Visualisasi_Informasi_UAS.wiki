@@ -1,7 +1,8 @@
 # Data Puskesmas Kalimantan Timur 2015 menggunakan Aplikasi MapLinke
 
- MapLinker adalah alat analisis, serta antarmuka penelusuran, yang memfasilitasi integrasi seluruh rangkaian urutan genom dengan peta fisik berbasis-klon. Menggunakan lokasi penanda urutan pada peta fisik, MapLinker menghasilkan peta urutan sementara genom yang berfungsi untuk memverifikasi peta dan untuk memandu penyelesaian genom-lebar
- Pusat kesehatan masyarakat (Puskesmas) Kalimantan Timur sebagai ujung tombak dan sekaligus sebagai tolak ukur pelayanan publik di bidang kesehatan, merupakan salah satu pilar dalam memenuhi tuntutan reformasi birokrasi.Selaku pelayanan kesehatan yang langsung bersentuhan dengan masyarakat, tentu harus mendapat pengakuan dari pemerintah dalam memberikan pelayanan.
+MapLinker adalah alat analisis, serta antarmuka penelusuran, yang memfasilitasi integrasi seluruh rangkaian urutan genom dengan peta fisik berbasis-klon. Menggunakan lokasi penanda urutan pada peta fisik, MapLinker menghasilkan peta urutan sementara genom yang berfungsi untuk memverifikasi peta dan untuk memandu penyelesaian genom-lebar
+ 
+Pusat kesehatan masyarakat (Puskesmas) Kalimantan Timur sebagai ujung tombak dan sekaligus sebagai tolak ukur pelayanan publik di bidang kesehatan, merupakan salah satu pilar dalam memenuhi tuntutan reformasi birokrasi.Selaku pelayanan kesehatan yang langsung bersentuhan dengan masyarakat, tentu harus mendapat pengakuan dari pemerintah dalam memberikan pelayanan.
 #
 #
 ![image](https://user-images.githubusercontent.com/61131073/88014137-23f89980-caa9-11ea-81ee-a841a65152e9.png)
