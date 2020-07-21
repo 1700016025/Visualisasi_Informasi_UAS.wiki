@@ -10,11 +10,20 @@ Pusat kesehatan masyarakat (Puskesmas) Kalimantan Timur sebagai ujung tombak dan
 Data yang akan divisualisasikan adalah data provinsi yang setiap data berbeda-beda sesuai data yang diinginkan. berikut adalah data Puskesmas Kalimantan Timur 2015.
 #
 #
-Agar mudah dipahami maka akan dibuat chart (Diagram) dengan data yang telah diakses dari Badan Pusat Statistik Provinsi Kaltim.
-Berikut ini telah dibuat Column Chart untuk membandingkan nilai pada tiap kategorinya
+![image](https://user-images.githubusercontent.com/61131073/88041373-3ab4e580-cad5-11ea-9e71-dc96ab04b6d8.png)
+#
+#
+#Menyiapkan Data JSON
+data JSON yang telah dibuat kemudian dimasukkan kedalam file data JSON sesuai dengan tempatnya masing-masing dan data JSON ini akan diletakkan di kalimantan timur dan jangan lupa di simpan. gambarnya sebagai berikut.
 #
 #
 ![image](https://user-images.githubusercontent.com/61131073/88014118-16dbaa80-caa9-11ea-805a-8e48317c09ad.png)
 #
 #
+Agar mudah dipahami maka akan dibuat chart (Diagram) dengan data yang telah diakses dari Badan Pusat Statistik Provinsi Kaltim. skript diatas telah dibuat Column Chart untuk membandingkan nilai pada tiap kategorinya
+#
+#
 ![image](https://user-images.githubusercontent.com/61131073/88014173-3ecb0e00-caa9-11ea-8f3b-e72352964c17.png)
+#
+#
+
