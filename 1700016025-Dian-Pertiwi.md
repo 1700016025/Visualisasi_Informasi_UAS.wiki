@@ -13,7 +13,7 @@ Data yang akan divisualisasikan adalah data provinsi yang setiap data berbeda-be
 ![image](https://user-images.githubusercontent.com/61131073/88041373-3ab4e580-cad5-11ea-9e71-dc96ab04b6d8.png)
 #
 #
-#Menyiapkan Data JSON
+# Menyiapkan Data JSON
 
 Data JSON yang telah dibuat kemudian dimasukkan kedalam file data JSON sesuai dengan tempatnya masing-masing dan data JSON ini akan diletakkan di kalimantan timur dan jangan lupa di simpan. gambarnya sebagai berikut.
 #
