@@ -7,7 +7,9 @@ Pusat kesehatan masyarakat (Puskesmas) Kalimantan Timur sebagai ujung tombak dan
 ![image](https://user-images.githubusercontent.com/61131073/88014137-23f89980-caa9-11ea-81ee-a841a65152e9.png)
 #
 #
-
+Data yang akan divisualisasikan adalah data provinsi yang setiap data berbeda-beda sesuai data yang diinginkan. berikut adalah data Puskesmas Kalimantan Timur 2015.
+#
+#
 Agar mudah dipahami maka akan dibuat chart (Diagram) dengan data yang telah diakses dari Badan Pusat Statistik Provinsi Kaltim.
 Berikut ini telah dibuat Column Chart untuk membandingkan nilai pada tiap kategorinya
 #
