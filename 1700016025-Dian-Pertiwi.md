@@ -19,7 +19,12 @@ Data yang akan divisualisasikan adalah data provinsi yang setiap data berbeda-be
 Data JSON yang telah dibuat kemudian dimasukkan kedalam file data JSON sesuai dengan tempatnya masing-masing dan data JSON ini akan diletakkan di kalimantan timur dan jangan lupa di simpan. gambarnya sebagai berikut.
 #
 #
-    {
+      {
+        "ID": 21,
+        "kode": 64,
+        "Propinsi": "KALIMANTAN TIMUR",
+        "SUMBER": "Badan Pusat Statistik Provinsi Kalimantan Timur",
+        "charts": [{
                 "title": "Data Puskesmas Di Kalimantan Timur 2015",
                 "type": "ColumnChart",
                 "columns": ["Kabupaten/Kota", "Puskesmas", "Puskemas Pembantu", "Dokter Puskemas"],
@@ -35,7 +40,11 @@ Data JSON yang telah dibuat kemudian dimasukkan kedalam file data JSON sesuai de
                     ["Bontang", 6, 2, 35],
                     ["Mahakam Ulu", 5, 18, 9]
                 ]
-            },
+            }
+     ],
+        "color": "green",
+        "markers": []
+    },
 #
 #
 ![image](https://user-images.githubusercontent.com/61131073/88014118-16dbaa80-caa9-11ea-805a-8e48317c09ad.png)
