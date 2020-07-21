@@ -54,6 +54,12 @@ Agar mudah dipahami maka akan dibuat chart (Diagram) dengan data yang telah diak
 Setelah data berhasil di tampilkan data dapat di push ke repository yang telah tersedia dengan tampilan sebagai berikut
 #
 #
+![image](https://user-images.githubusercontent.com/61131073/88046339-dac13d80-cada-11ea-866a-afbdaca38bbc.png)
+#
+#
+#Gambaran Grafik Puskesmas Kalimantan Timur 2015
+#
+#
 ![image](https://user-images.githubusercontent.com/61131073/88014173-3ecb0e00-caa9-11ea-8f3b-e72352964c17.png)
 #
 #
