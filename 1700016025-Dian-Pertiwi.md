@@ -1,4 +1,4 @@
-##Data Puskesmas Kalimantan Timur 2015
+# Data Puskesmas Kalimantan Timur 2015
 
 
 Pusat kesehatan masyarakat (Puskesmas) sebagai ujung tombak dan sekaligus sebagai tolok ukur pelayanan publik di bidang kesehatan, merupakan salah satu pilar dalam memenuhi tuntutan reformasi birokrasi. Selaku pelayanan kesehatan yang langsung bersentuhan dengan masyarakat, tentu harus mendapat pengakuan dari pemerintah dalam memberikan pelayanan.
